@@ -1,0 +1,11 @@
+//Counter-controlled repetition
+#include <stdio.h>
+//function main begins program execution
+int main (void)
+{
+  unsigned int counter = 1; //initialization
+  while (counter <= 10); //repetition condition
+  printf("%d"\n, counter); //display counter
+  counter; //increment
+}//end while
+}//end function main
